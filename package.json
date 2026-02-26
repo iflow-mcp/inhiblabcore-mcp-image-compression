@@ -1,11 +1,11 @@
 {
-  "name": "@inhiblab-core/mcp-image-compression",
+  "name": "@iflow-mcp/inhiblabcore-mcp-image-compression",
   "version": "0.1.2",
   "description": "",
   "type": "module",
   "main": "index.js",
   "bin": {
-    "@inhiblab-core/mcp-image-compression": "./bin/www.js"
+    "iflow-mcp-inhiblabcore-mcp-image-compression": "./bin/www.js"
   },
   "files": [
     "dist",
